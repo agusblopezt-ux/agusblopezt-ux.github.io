@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agustina López Torres · Customer Insights & Data Science</title>
+<meta name="description" content="Portfolio de Agustina López Torres: experiencia de cliente, NPS y análisis de datos con Python y SQL.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#13112b);--panel:light-dark(#f7f6ff,#1d1a3d);--ink:light-dark(#1E1B4B,#ecebff);--mut:light-dark(#5B5794,#b3afe0);--rule:light-dark(#e6e3f7,#2e2a5a);--brand:light-dark(#6C5CE7,#a99bff);--brandbg:light-dark(#ECE9FF,#2b2560);--cel:light-dark(#0C6FA8,#7cc8f2);--celbg:light-dark(#E3F4FD,#163a55)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'Plus Jakarta Sans',Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--brand)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+h1,h2,h3{letter-spacing:-.02em;line-height:1.15;margin:0}
+h1{font-size:clamp(36px,6vw,60px);font-weight:800}
+h2{font-size:clamp(26px,3.6vw,34px);font-weight:800}
+h3{font-size:20px;font-weight:700}
+.eb{font-size:14px;font-weight:700;color:var(--brand);text-transform:uppercase;letter-spacing:.06em;margin:0 0 10px}
+header{padding:72px 0 56px;border-bottom:1px solid var(--rule)}
+.role{font-size:clamp(18px,2.4vw,22px);font-weight:600;color:var(--brand);margin:12px 0 18px}
+.intro{font-size:18px;max-width:680px;margin:0}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:999px;border:1px solid var(--rule);color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn:hover{border-color:var(--brand)}
+.btn svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.btn:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+section{padding:56px 0;border-bottom:1px solid var(--rule)}
+.case{display:grid;grid-template-columns:1.05fr 1fr;gap:32px;background:var(--panel);border-radius:20px;padding:28px;margin-top:24px}
+.case img{width:100%;border-radius:12px;border:1px solid var(--rule);display:block}
+.case p{margin:10px 0}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}
+.tag{font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--brandbg);color:var(--brand)}
+.tag.c{background:var(--celbg);color:var(--cel)}
+.mini{background:var(--bg);border:1px solid var(--rule);border-radius:14px;padding:20px}
+.mt{font-size:13px;font-weight:700;color:var(--mut);margin:0 0 14px!important}
+.mr{display:grid;grid-template-columns:110px 1fr 64px;gap:12px;align-items:center;margin:12px 0}
+.mn{font-size:14px;font-weight:600}
+.mb{position:relative;height:12px;background:var(--panel);border-radius:6px}
+.mb::after{content:'';position:absolute;left:50%;top:-5px;bottom:-5px;width:2px;background:var(--mut)}
+.mb i{position:absolute;top:0;bottom:0;border-radius:6px;background:var(--brand)}
+.mb i.lo{background:#F26B5B}
+.mb em{position:absolute;top:5px;height:2px;background:var(--ink)}
+.mr b{font-size:20px;font-weight:800;text-align:right;font-variant-numeric:tabular-nums}
+.mr small{font-size:12px;color:var(--mut);font-weight:700}
+.ms{display:grid;grid-template-columns:110px 1fr 64px;gap:12px;font-size:11px;color:var(--mut)}
+.msb{display:flex;justify-content:space-between}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+.facts div{border-top:3px solid var(--brand);padding-top:8px}
+.facts b{display:block;font-size:24px;font-weight:800}
+.facts span{font-size:13px;color:var(--mut)}
+.lbl{font-size:13px;font-weight:700;color:var(--mut);text-transform:uppercase;letter-spacing:.05em;margin:16px 0 2px}
+.xp{list-style:none;padding:0;margin:24px 0 0}
+.xp li{display:grid;grid-template-columns:240px 1fr;gap:20px;padding:18px 0;border-top:1px solid var(--rule)}
+.xp .co{font-weight:700}
+.xp .co span{display:block;font-weight:500;color:var(--mut);font-size:14px}
+.xp p{margin:0}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:24px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chip{border:1px solid var(--rule);border-radius:10px;padding:6px 12px;font-size:15px;font-weight:600}
+.edu{list-style:none;padding:0;margin:12px 0 0}
+.edu li{padding:8px 0;border-top:1px solid var(--rule)}
+.edu span{color:var(--mut);font-size:14px}
+footer{padding:48px 0 64px}
+footer p{color:var(--mut);margin:12px 0 0}
+@media(max-width:760px){.case,.grid2{grid-template-columns:1fr}.case{padding:16px;gap:20px}.mini{padding:14px}.mr,.ms{grid-template-columns:92px 1fr 58px;gap:8px}.mn{font-size:13px}.xp li{grid-template-columns:1fr;gap:4px}.facts b{font-size:20px}header{padding:48px 0 40px}}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap">
+<p class="eb">Portfolio</p>
+<h1>Agustina López Torres</h1>
+<p class="role">Customer Insights &amp; Data Science</p>
+<p class="intro">Analizo la experiencia de cliente para encontrar qué la mejora y qué la frena. Trabajé con NPS, CSAT y voz del cliente en salud, fintech, logística y software, y uso Python y SQL para pasar de las encuestas y los comentarios a decisiones de negocio.</p>
+<div class="links">
+<a class="btn pri" href="#casos">Ver casos</a>
+<a class="btn" href="https://www.linkedin.com/in/agustina-bel%C3%A9n-l%C3%B3pez-torres-0b748816a/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v6M8 7.5v.01M12 17v-6M12 13.5a2.5 2.5 0 0 1 5 0V17"/></svg>LinkedIn</a>
+<a class="btn" href="https://github.com/agusblopezt-ux" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg>GitHub</a>
+<a class="btn" href="mailto:agusblopezt@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>agusblopezt@gmail.com</a>
+</div>
+</div>
+</header>
+
+<section id="casos">
+<div class="wrap">
+<p class="eb">Casos</p>
+<h2>Análisis de punta a punta</h2>
+<article class="case">
+<div>
+<div class="mini" role="img" aria-label="NPS por audiencia: Activo 63, Churn 65, No convertido 42, con su margen de error">
+<p class="mt">NPS por audiencia, con margen de error</p>
+<div class="mr"><span class="mn">Activo</span><span class="mb"><i style="left:50%;width:31.5%"></i><em style="left:79%;width:5%"></em></span><b>63 <small>±5</small></b></div>
+<div class="mr"><span class="mn">Churn</span><span class="mb"><i style="left:50%;width:32.5%"></i><em style="left:79.5%;width:6.5%"></em></span><b>65 <small>±7</small></b></div>
+<div class="mr"><span class="mn">No convertido</span><span class="mb"><i class="lo" style="left:50%;width:21%"></i><em style="left:65%;width:11%"></em></span><b>42 <small>±11</small></b></div>
+<div class="ms"><span></span><span class="msb"><span>−100</span><span>0</span><span>100</span></span><span></span></div>
+</div>
+<div class="facts">
+<div><b>1.250</b><span>respuestas analizadas</span></div>
+<div><b>3</b><span>audiencias comparadas</span></div>
+<div><b>0,72</b><span>AUC del modelo</span></div>
+</div>
+</div>
+<div>
+<h3>NPS transaccional en una fintech de compra de dólares</h3>
+<p class="lbl">La pregunta</p>
+<p>¿Por qué los usuarios recomiendan o no la compra y venta de dólares en la app, y qué conviene arreglar primero?</p>
+<p class="lbl">Qué hice</p>
+<p>Separé el NPS por audiencia con márgenes de error por bootstrap, medí cuántos puntos resta y podría sumar cada motivo, clasifiqué los comentarios con un modelo de sentimiento y usé una regresión logística para ver qué temas se asocian a ser detractor.</p>
+<p class="lbl">Qué encontré</p>
+<p>El precio es lo que más resta y los que no terminan la operación son la audiencia más insatisfecha. Rendimientos y extracción multiplican las chances de ser detractor.</p>
+<div class="tags"><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">scikit-learn</span><span class="tag">pysentimiento</span><span class="tag c">Tablero interactivo</span></div>
+<div class="links" style="margin-top:8px">
+<a class="btn pri" href="https://agusblopezt-ux.github.io/caso-nps-fintech/" target="_blank" rel="noopener">Ver tablero</a>
+<a class="btn" href="https://github.com/agusblopezt-ux/caso-nps-fintech" target="_blank" rel="noopener">Ver código</a>
+</div>
+<p style="font-size:13px;color:var(--mut);margin-top:14px">Basado en un caso real, con la empresa anonimizada y datos ficticios.</p>
+</div>
+</article>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<p class="eb">Experiencia</p>
+<h2>Dónde lo apliqué</h2>
+<ul class="xp">
+<li><div class="co">Medifé<span>Especialista de Customer Insight</span></div><p>Métricas de canales digitales, voz y retención; cruce de datos operativos con experiencia y tableros para las áreas de negocio.</p></li>
+<li><div class="co">Swiss Medical Group<span>Analista Ssr de CX</span></div><p>Reduje el análisis de comentarios de una semana a un día y armé reportes de experiencia para tres gerencias.</p></li>
+<li><div class="co">Banza<span>CX Process</span></div><p>Armé el tablero de atención en Zendesk y lancé el primer envío de NPS.</p></li>
+<li><div class="co">OCASA<span>Project Specialist NPS</span></div><p>Programa de NPS en una empresa de logística.</p></li>
+<li><div class="co">Colppy<span>Loyalty Analyst</span></div><p>Fidelización y retención de clientes en un software de gestión.</p></li>
+<li><div class="co">Kavak<span>Team Leader</span></div><p>Liderazgo de equipo.</p></li>
+</ul>
+</div>
+</section>
+
+<section>
+<div class="wrap grid2">
+<div>
+<p class="eb">Herramientas</p>
+<h3>Con qué trabajo</h3>
+<div class="chips"><span class="chip">Python · pandas</span><span class="chip">scikit-learn</span><span class="chip">SQL</span><span class="chip">Power BI</span><span class="chip">Excel</span><span class="chip">MicroStrategy</span><span class="chip">Qualtrics</span><span class="chip">Zendesk</span></div>
+</div>
+<div>
+<p class="eb">Formación</p>
+<h3>Qué estudié</h3>
+<ul class="edu">
+<li>Data Science · Henry <span>(en curso)</span></li>
+<li>Data Analyst · Coderhouse</li>
+<li>Licenciatura en Administración · UAI <span>(en curso)</span></li>
+<li>Abogacía · UBA</li>
+</ul>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="wrap">
+<h2>Contacto</h2>
+<div class="links">
+<a class="btn pri" href="mailto:agusblopezt@gmail.com">agusblopezt@gmail.com</a>
+<a class="btn" href="https://www.linkedin.com/in/agustina-bel%C3%A9n-l%C3%B3pez-torres-0b748816a/" target="_blank" rel="noopener">LinkedIn</a>
+<a class="btn" href="https://github.com/agusblopezt-ux" target="_blank" rel="noopener">GitHub</a>
+</div>
+<p>Buenos Aires, Argentina</p>
+</div>
+</footer>
+</body>
+</html>
